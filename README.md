@@ -1,6 +1,6 @@
 # autocontentapi
 
-TypeScript SDK and CLI for the [AutoContent API](https://autocontentapi.com/developers).
+TypeScript SDK and CLI for the [AutoContent API](https://autocontentapi.com/developers). AutoContent API is an independent service. It is not affiliated with, sponsored by or endorsed by Google. Gemini, Gemini Notebook and NotebookLM are trademarks of Google LLC.
 
 ```bash
 npm install autocontentapi
