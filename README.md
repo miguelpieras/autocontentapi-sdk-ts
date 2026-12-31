@@ -6,7 +6,7 @@ TypeScript SDK and CLI for the [AutoContent API](https://autocontentapi.com/deve
 npm install autocontentapi
 ```
 
-Requires Node.js 20+. Create an API key at [platform.autocontentapi.com/keys](https://platform.autocontentapi.com/keys).
+Requires Node.js 20+. Create an API key at [platform.autocontentapi.com/keys](https://platform.autocontentapi.com/keys) after your first payment.
 
 ## Quickstart
 
